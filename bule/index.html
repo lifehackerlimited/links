@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Bule</title>
+<style>
+@font-face{font-family:Head;src:url('Recursive-Black.ttf') format('truetype');font-display:swap}
+@font-face{font-family:Body;src:url('Recursive-Regular.ttf') format('truetype');font-display:swap}
+:root{--bg:#0a1f18;--fg:#eef2ea;--muted:#9db3a8;--accent:#2fbf71;--on-accent:#ffffff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);font:16px/1.45 Body,system-ui,-apple-system,"Segoe UI",sans-serif;
+  min-height:100vh;padding:28px 16px 40px}
+main{max-width:520px;margin:0 auto}
+header{text-align:center;margin-bottom:22px}
+header img{height:64px;width:auto;max-width:80%;display:block;margin:0 auto 10px}
+header img.wordmark{height:48px}
+h1{font:28px/1.15 Head,system-ui,sans-serif;letter-spacing:-.01em}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tag{color:var(--muted);font-size:14px;margin-top:4px}
+.cta{display:block;text-align:center;background:var(--accent);color:var(--on-accent);text-decoration:none;
+  font:20px/1.2 Head,system-ui,sans-serif;padding:18px 20px;border-radius:14px;margin:0 0 28px;
+  box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.cta:active{transform:translateY(1px)}
+h2{font:13px/1 Body,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);
+  margin:0 0 12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{display:block;text-decoration:none;color:inherit;border-radius:12px;overflow:hidden;
+  background:color-mix(in srgb,var(--fg) 7%,var(--bg))}
+.card img,.card .ph{display:block;width:100%;aspect-ratio:4/5;object-fit:contain;background:#000}
+/* contain: a square card keeps its edges (its words run to the sides); a 4:5 picture fills the slot */
+.card .ph{background:linear-gradient(135deg,var(--accent),color-mix(in srgb,var(--accent) 45%,var(--bg)))}
+.card p{padding:9px 10px 2px;font:14px/1.3 Head,system-ui,sans-serif;display:-webkit-box;-webkit-line-clamp:3;
+  -webkit-box-orient:vertical;overflow:hidden}
+.card time{display:block;padding:0 10px 10px;font-size:12px;color:var(--muted)}
+footer{text-align:center;margin-top:28px;font-size:13px;color:var(--muted)}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<main>
+<header><img src="bule-mark.png" alt=""><h1>Bule</h1><p class="tag">bule.life</p></header>
+<a class="cta" href="https://bule.life?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=bio">Check a price</a>
+<h2>Latest posts</h2>
+<div class="grid">
+<a class="card" href="https://bule.life?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=P52"><img src="p/P52.jpg" alt="" loading="lazy" width="400"><p>The Colombo tuk-tuk trick every backpacker needs</p><time>30 Nov 2026</time></a>
+<a class="card" href="https://bule.life?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=P51"><img src="p/P51.jpg" alt="" loading="lazy" width="400"><p>Istanbul: when to haggle (and when not)</p><time>29 Nov 2026</time></a>
+<a class="card" href="https://bule.life?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=P46"><img src="p/P46.jpg" alt="" loading="lazy" width="400"><p>In Fiji, go easy on the haggling</p><time>28 Nov 2026</time></a>
+<a class="card" href="https://bule.life?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=P47"><img src="p/P47.jpg" alt="" loading="lazy" width="400"><p>Marrakech secret: walk away, politely</p><time>25 Nov 2026</time></a>
+<a class="card" href="https://bule.life?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=P40"><img src="p/P40.jpg" alt="" loading="lazy" width="400"><p>Zanzibar? Ask: how much in shillings?</p><time>24 Nov 2026</time></a>
+<a class="card" href="https://bule.life?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=P37"><img src="p/P37.jpg" alt="" loading="lazy" width="400"><p>That Lisbon bread basket? Not free.</p><time>24 Nov 2026</time></a>
+<a class="card" href="https://bule.life?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=P32"><img src="p/P32.jpg" alt="" loading="lazy" width="400"><p>Cartagena&#x27;s best haggle? A polite &#x27;No, gracias&#x27;</p><time>23 Nov 2026</time></a>
+<a class="card" href="https://bule.life?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=P28"><img src="p/P28.jpg" alt="" loading="lazy" width="400"><p>In Bangkok, the smiliest haggler wins</p><time>23 Nov 2026</time></a>
+<a class="card" href="https://bule.life?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=P2"><img src="p/P2.jpg" alt="" loading="lazy" width="400"><p>Heading to Cusco? Break your big notes first</p><time>22 Nov 2026</time></a>
+</div>
+<footer><a href="https://bule.life?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=bio">bule.life</a></footer>
+</main>
+</body>
+</html>
